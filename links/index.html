@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aziel — все ссылки</title>
+<meta name="description" content="Aziel — кыргызский артист и режиссёр клипов. Telegram-канал со всеми песнями, Instagram и YouTube в одном месте.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://aziel.me/links/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aziel.me/links/">
+<meta property="og:title" content="Aziel — все ссылки">
+<meta property="og:description" content="Песни, клипы и вера. Telegram, Instagram и YouTube в одном месте.">
+<meta property="og:image" content="https://aziel.me/assets/img/og-home.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-display-300.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../assets/fonts/golos.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../assets/img/links-avatar.jpg" as="image">
+<style>
+/* =========================================================
+   aziel.me/links — Link-Seite (Link in Bio)
+   Gleiche Welt wie die Startseite: Schwarz, gebürstetes Gold,
+   Inter Display + Golos Text. Alles in dieser Datei.
+   Neuen Link hinzufügen: einen <li> in der Liste kopieren.
+   ========================================================= */
+
+@font-face { font-family:"Inter Display"; src:url("../assets/fonts/inter-display-300.woff") format("woff"); font-weight:300; font-style:normal; font-display:swap }
+@font-face { font-family:"Inter Display"; src:url("../assets/fonts/inter-display-500.woff") format("woff"); font-weight:400 500; font-style:normal; font-display:swap }
+@font-face { font-family:"Golos Text"; src:url("../assets/fonts/golos.woff") format("woff"); font-weight:400 900; font-style:normal; font-display:swap }
+
+:root {
+  --schwarz:#000;
+  --bronze-tief:#6e4a26;
+  --bronze:#ac824d;
+  --gold:#d6bc88;
+  --champagner:#f3e8d0;
+  --text:#e8dfcd;
+  --leise:#a39782;
+  --linie:rgba(172,130,77,.42);
+  --linie-zart:rgba(172,130,77,.2);
+  --metall:linear-gradient(100deg,
+    #6e4a26 0%, #a87b45 16%, #e9cf98 30%, #fff1cc 36%, #c79a5e 46%,
+    #7a532c 60%, #b88a52 74%, #ecd3a0 86%, #8a6034 100%);
+  --display:"Inter Display", "Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans:"Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --foto:168px;
+}
+
+*, *::before, *::after { box-sizing:border-box }
+html { -webkit-text-size-adjust:100%; background:var(--schwarz) }
+body {
+  margin:0; min-height:100vh; min-height:100svh;
+  display:flex; flex-direction:column; align-items:center;
+  padding:calc(var(--foto) / 2 + max(40px, env(safe-area-inset-top))) 18px max(28px, env(safe-area-inset-bottom));
+  background:
+    radial-gradient(ellipse 70% 42% at 50% 0%, rgba(172,130,77,.22), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(110,74,38,.16), transparent 70%),
+    var(--schwarz);
+  color:var(--text); font-family:var(--sans); font-size:1rem; line-height:1.55;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; overflow-x:hidden;
+}
+img, svg { display:block; max-width:100% }
+a { color:inherit }
+::selection { background:var(--bronze); color:#000 }
+:focus-visible { outline:2px solid var(--gold); outline-offset:4px }
+
+/* ---------- Karte ---------- */
+
+.karte {
+  position:relative; width:100%; max-width:440px; margin-top:auto;
+  padding:calc(var(--foto) / 2 + 26px) clamp(20px, 6vw, 34px) 34px;
+  border-radius:28px; text-align:center;
+  background:linear-gradient(180deg, rgba(28,24,18,.86), rgba(10,9,7,.92));
+  box-shadow:0 30px 80px -30px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,241,204,.05);
+}
+/* goldener Rahmen als Verlauf */
+.karte::before {
+  content:""; position:absolute; inset:0; border-radius:inherit; padding:1px; pointer-events:none;
+  background:linear-gradient(160deg, rgba(233,207,152,.75), rgba(172,130,77,.18) 35%, rgba(172,130,77,.12) 65%, rgba(233,207,152,.55));
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor; mask-composite:exclude;
+}
+
+/* ---------- Foto ---------- */
+
+.foto {
+  position:absolute; left:50%; top:0; width:var(--foto); height:var(--foto);
+  transform:translate(-50%, -50%);
+}
+.foto-ring {
+  position:absolute; inset:-7px; border-radius:50%;
+  background:conic-gradient(from 0deg, #6e4a26, #e9cf98, #fff1cc, #c79a5e, #7a532c, #b88a52, #ecd3a0, #8a6034, #6e4a26);
+  animation:drehen 14s linear infinite;
+}
+.foto-ring::after { content:""; position:absolute; inset:3px; border-radius:50%; background:#0b0a08 }
+.foto img {
+  position:relative; width:100%; height:100%; border-radius:50%; object-fit:cover;
+  box-shadow:0 0 0 1px rgba(0,0,0,.6), 0 18px 50px -10px rgba(214,188,136,.35);
+}
+@keyframes drehen { to { transform:rotate(360deg) } }
+
+/* ---------- Funkeln ---------- */
+
+.funke { position:absolute; color:var(--champagner); pointer-events:none; animation:funkeln 3.6s ease-in-out infinite }
+.funke svg { width:100%; height:100%; filter:drop-shadow(0 0 6px rgba(255,241,204,.55)) }
+.foto .f1 { width:30px; height:30px; right:-38px; top:6px }
+.foto .f2 { width:14px; height:14px; right:-50px; top:40px; animation-delay:-1.2s }
+.foto .f3 { width:26px; height:26px; left:-40px; bottom:14px; animation-delay:-2.1s }
+.foto .f4 { width:12px; height:12px; left:-18px; bottom:-2px; animation-delay:-.6s }
+@keyframes funkeln {
+  0%, 100% { opacity:1; transform:scale(1) rotate(0deg) }
+  50% { opacity:.35; transform:scale(.62) rotate(25deg) }
+}
+
+/* ---------- Text ---------- */
+
+.name {
+  margin:0; font-family:var(--display); font-weight:300; font-size:clamp(3rem, 14vw, 3.75rem); line-height:1; letter-spacing:-.01em;
+  padding:.04em .06em .1em;
+  background:var(--metall); background-size:220% 100%; background-position:18% 0;
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  animation:glanz 9s ease-in-out infinite alternate;
+}
+@keyframes glanz { to { background-position:82% 0 } }
+.rolle {
+  margin:14px 0 0; font-size:.74rem; font-weight:500; letter-spacing:.24em; text-transform:uppercase; color:var(--gold);
+}
+.text { margin:14px auto 0; max-width:30ch; color:var(--text); font-size:1rem; text-wrap:balance }
+
+/* Ornament: кочкор мүйүз zwischen zwei Linien */
+.orn { display:flex; align-items:center; gap:14px; margin:26px 0 24px; color:var(--bronze) }
+.orn::before, .orn::after { content:""; flex:1; height:1px; background:linear-gradient(90deg, transparent, var(--linie)) }
+.orn::after { background:linear-gradient(270deg, transparent, var(--linie)) }
+.orn svg { width:46px; height:23px; flex:none }
+
+/* ---------- Links ---------- */
+
+.links { list-style:none; margin:0; padding:0; display:grid; gap:14px }
+.links li { position:relative }
+.link {
+  position:relative; display:flex; align-items:center; gap:14px; min-height:68px; padding:10px 16px 10px 12px;
+  border:1px solid var(--linie); border-radius:16px; overflow:hidden; isolation:isolate;
+  background:rgba(255,241,204,.025); text-decoration:none; text-align:left;
+  transition:border-color .3s, background-color .3s, transform .25s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+/* Lichtstreif beim Darüberfahren */
+.link::after {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(110deg, transparent 30%, rgba(255,241,204,.12) 50%, transparent 70%);
+  transform:translateX(-110%); transition:transform .8s var(--ease);
+}
+.link:hover, .link:focus-visible { border-color:var(--gold); background-color:rgba(172,130,77,.1) }
+.link:hover::after, .link:focus-visible::after { transform:translateX(110%) }
+.link:active { transform:scale(.985) }
+
+.ikon {
+  flex:none; display:grid; place-items:center; width:44px; height:44px; border-radius:12px;
+  background:var(--metall); background-size:200% 100%; background-position:30% 0; color:#140d05;
+  transition:background-position .6s var(--ease);
+}
+.link:hover .ikon { background-position:70% 0 }
+.ikon svg { width:22px; height:22px }
+.label { flex:1; min-width:0; display:flex; flex-direction:column; gap:2px }
+.label strong { font-family:var(--display); font-weight:500; font-size:1.08rem; letter-spacing:.01em; color:var(--champagner); line-height:1.2 }
+.label small { font-size:.84rem; color:var(--leise); line-height:1.3 }
+.pfeil { flex:none; width:20px; height:20px; color:var(--gold); transition:transform .3s var(--ease) }
+.link:hover .pfeil { transform:translateX(4px) }
+
+/* Funken neben den Knöpfen, abwechselnd links und rechts */
+.links .funke { width:13px; height:13px; top:50%; margin-top:-6.5px }
+.links li:nth-child(odd) .funke { left:-22px }
+.links li:nth-child(even) .funke { right:-22px }
+.links li:nth-child(2) .funke { animation-delay:-1.4s }
+.links li:nth-child(3) .funke { animation-delay:-2.6s }
+@media (max-width:420px) {
+  .links li:nth-child(odd) .funke { left:-17px }
+  .links li:nth-child(even) .funke { right:-17px }
+  .link { gap:12px; padding-right:12px }
+}
+
+/* ---------- Fuß ---------- */
+
+.fuss { margin:26px 0 auto; font-size:.8rem; color:var(--leise); text-align:center; display:flex; flex-wrap:wrap; justify-content:center; gap:.4rem 1.2rem }
+.fuss a { text-decoration:none; color:var(--leise); transition:color .2s }
+.fuss a:hover { color:var(--gold) }
+.fuss .seite { color:var(--gold); letter-spacing:.06em }
+
+/* ---------- Auftritt ---------- */
+
+.auf { opacity:0; transform:translateY(14px); animation:auf .9s var(--ease) forwards; animation-delay:calc(var(--i, 0) * 90ms + 120ms) }
+@keyframes auf { to { opacity:1; transform:none } }
+.foto.auf { transform:translate(-50%, -50%) scale(.92); animation-name:auf-foto }
+@keyframes auf-foto { to { opacity:1; transform:translate(-50%, -50%) } }
+
+@media (prefers-reduced-motion:reduce) {
+  *, *::before, *::after { animation:none !important; transition:none !important }
+  .auf { opacity:1; transform:none }
+  .foto.auf { transform:translate(-50%, -50%) }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="stern" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C12.7 6.6 17.4 11.3 24 12 17.4 12.7 12.7 17.4 12 24 11.3 17.4 6.6 12.7 0 12 6.6 11.3 11.3 6.6 12 0Z"/></symbol>
+  <symbol id="pfeil" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="orn" viewBox="0 0 120 60"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M60 58V26C60 12 48 4 36 6C22 8 16 22 22 32C27 41 40 40 42 31C44 24 37 19 32 23"/><path d="M60 26C60 12 72 4 84 6C98 8 104 22 98 32C93 41 80 40 78 31C76 24 83 19 88 23"/><path d="M60 46C54 40 44 42 44 50C44 55 50 57 53 53"/><path d="M60 46C66 40 76 42 76 50C76 55 70 57 67 53"/></g><circle cx="60" cy="20" r="2.4" fill="currentColor"/></symbol>
+</svg>
+
+<main class="karte">
+
+  <div class="foto auf" style="--i:0">
+    <span class="foto-ring" aria-hidden="true"></span>
+    <img src="../assets/img/links-avatar.jpg" width="720" height="720" alt="Aziel — косички, чёрное худи, взгляд через плечо">
+    <span class="funke f1" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+    <span class="funke f2" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+    <span class="funke f3" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+    <span class="funke f4" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+  </div>
+
+  <h1 class="name auf" style="--i:1">Aziel</h1>
+  <p class="rolle auf" style="--i:2">Артист · режиссёр клипов</p>
+  <p class="text auf" style="--i:3">Хип-хоп, традиция и&nbsp;вера в&nbsp;одной картине 🇰🇬🇩🇪</p>
+
+  <div class="orn auf" style="--i:4" aria-hidden="true"><svg><use href="#orn"/></svg></div>
+
+  <ul class="links">
+    <li class="auf" style="--i:5">
+      <a class="link" href="https://t.me/azielme">
+        <span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M21.4 3.6 2.9 10.7c-1 .4-1 1.8.1 2.1l4.6 1.5 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.4 4.7 3.4c.7.5 1.6.1 1.8-.7l3-15.3c.2-1.1-.9-2-1.9-1.6ZM9.6 14.2l-.5 3.5-1.2-3.9 9.6-6.1-7.9 6.5Z"/></svg></span>
+        <span class="label"><strong>Telegram</strong><small>Все песни — бесплатно<br>и&nbsp;без&nbsp;рекламы</small></span>
+        <svg class="pfeil" aria-hidden="true"><use href="#pfeil"/></svg>
+      </a>
+      <span class="funke" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+    </li>
+    <li class="auf" style="--i:6">
+      <a class="link" href="https://instagram.com/aziel_timur">
+        <span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg></span>
+        <span class="label"><strong>Instagram</strong><small>@aziel_timur</small></span>
+        <svg class="pfeil" aria-hidden="true"><use href="#pfeil"/></svg>
+      </a>
+      <span class="funke" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+    </li>
+    <li class="auf" style="--i:7">
+      <a class="link" href="https://www.youtube.com/@azielme">
+        <span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M22.5 7.2c-.3-1.1-1.1-1.9-2.2-2.2C18.4 4.5 12 4.5 12 4.5s-6.4 0-8.3.5C2.6 5.3 1.8 6.1 1.5 7.2 1 9.1 1 12 1 12s0 2.9.5 4.8c.3 1.1 1.1 1.9 2.2 2.2 1.9.5 8.3.5 8.3.5s6.4 0 8.3-.5c1.1-.3 1.9-1.1 2.2-2.2.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8ZM9.8 15.3V8.7l5.7 3.3-5.7 3.3Z"/></svg></span>
+        <span class="label"><strong>YouTube</strong><small>Клипы · @azielme</small></span>
+        <svg class="pfeil" aria-hidden="true"><use href="#pfeil"/></svg>
+      </a>
+      <span class="funke" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+    </li>
+  </ul>
+
+</main>
+
+<footer class="fuss auf" style="--i:8">
+  <a class="seite" href="../">aziel.me</a>
+  <a href="../impressum.html" lang="de">Impressum</a>
+  <a href="../datenschutz.html" lang="de">Datenschutz</a>
+</footer>
+
+</body>
+</html>
