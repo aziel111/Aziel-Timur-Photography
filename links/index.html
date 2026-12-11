@@ -170,12 +170,26 @@ a { color:inherit }
 .pfeil { flex:none; width:20px; height:20px; color:var(--gold); transition:transform .3s var(--ease) }
 .link:hover .pfeil { transform:translateX(4px) }
 
+/* Gold-Knopf für «Поддержать» */
+.link--gold {
+  border-color:transparent; color:#140d05;
+  background:var(--metall); background-size:180% 100%; background-position:30% 0;
+  box-shadow:0 14px 40px -18px rgba(214,188,136,.55);
+  transition:background-position .6s var(--ease), transform .25s var(--ease);
+}
+.link--gold:hover, .link--gold:focus-visible { border-color:transparent; background:var(--metall); background-size:180% 100%; background-position:72% 0 }
+.link--gold .ikon { background:#140d05; color:var(--gold) }
+.link--gold .label strong { color:#140d05; font-weight:500 }
+.link--gold .label small { color:rgba(20,13,5,.72) }
+.link--gold .pfeil { color:#140d05 }
+
 /* Funken neben den Knöpfen, abwechselnd links und rechts */
 .links .funke { width:13px; height:13px; top:50%; margin-top:-6.5px }
 .links li:nth-child(odd) .funke { left:-22px }
 .links li:nth-child(even) .funke { right:-22px }
 .links li:nth-child(2) .funke { animation-delay:-1.4s }
 .links li:nth-child(3) .funke { animation-delay:-2.6s }
+.links li:nth-child(4) .funke { animation-delay:-.8s }
 @media (max-width:420px) {
   .links li:nth-child(odd) .funke { left:-17px }
   .links li:nth-child(even) .funke { right:-17px }
@@ -253,11 +267,19 @@ a { color:inherit }
       </a>
       <span class="funke" aria-hidden="true"><svg><use href="#stern"/></svg></span>
     </li>
+    <li class="auf" style="--i:8">
+      <a class="link link--gold" href="../support/">
+        <span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 20.6 10.6 19.3C5.4 14.6 2 11.5 2 7.7 2 4.6 4.4 2.3 7.4 2.3c1.7 0 3.4.8 4.6 2.1 1.2-1.3 2.9-2.1 4.6-2.1 3 0 5.4 2.3 5.4 5.4 0 3.8-3.4 6.9-8.6 11.6L12 20.6Z"/></svg></span>
+        <span class="label"><strong>Поддержать</strong><small>Стань партнёром<br>новых клипов</small></span>
+        <svg class="pfeil" aria-hidden="true"><use href="#pfeil"/></svg>
+      </a>
+      <span class="funke" aria-hidden="true"><svg><use href="#stern"/></svg></span>
+    </li>
   </ul>
 
 </main>
 
-<footer class="fuss auf" style="--i:8">
+<footer class="fuss auf" style="--i:9">
   <a class="seite" href="../">aziel.me</a>
   <a href="../impressum.html" lang="de">Impressum</a>
   <a href="../datenschutz.html" lang="de">Datenschutz</a>
